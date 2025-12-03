@@ -1,0 +1,59 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+header{
+    position: fixed;
+    background-color: black;
+    color:white;
+}
+
+.logo{
+    font-weight: bolder;
+    font-size: 35px;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-right: 0;
+     /* position: absolute;
+    right: 0px;
+    top:4px; */
+}
+a{
+    text-decoration: none;
+    color: rgb(249, 242, 242);
+    font-size: 14px;
+}
+h1{
+    text-align: center;
+}
+body{
+    background-color: indigo;
+    /* color: white; */
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:5px;
+    justify-self: center;
+}
+.box{
+
+    border-radius: 50px;
+    text-align: justify;
+    padding:15px;
+    height: 350px;;
+    width:350px;
+    margin: 35px;
+    background-color: silver;
+    box-shadow: 3px 3px 3px 4px red;
+}
+.box:hover{
+   
+    transform: scale(0.5);
+}
+
